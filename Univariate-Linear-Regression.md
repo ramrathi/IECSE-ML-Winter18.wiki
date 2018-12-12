@@ -1,3 +1,13 @@
+## Before you begin,
+Video triumphs over text and static images, so it would be really helpful for you if you checked out Andrew Ng's tutorial on Linear Regression on one variable. / 
+
+***
+
+[Andrew Ng - Linear Regression One Variable](https://www.youtube.com/watch?v=kHwlB_j7Hkc)
+
+***
+
+
 Linear regression is one of the most famous way to describe your data and make predictions on it.
 For example, if you are collecting real-estate information because you want to predict the house prices given, say, the size in square feet.
 
