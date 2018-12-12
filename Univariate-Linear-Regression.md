@@ -1,5 +1,5 @@
 ## Before you begin,
-Video triumphs over text and static images, so it would be really helpful for you if you checked out Andrew Ng's tutorial on Linear Regression on one variable. / 
+Video triumphs over text and static images, so it would be really helpful for you if you checked out Andrew Ng's tutorial on Linear Regression on one variable. 
 
 ***
 
