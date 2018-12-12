@@ -103,5 +103,4 @@ You can read the whole picture in reverse: every point of the cost function corr
 
 ## Further Reading
 * [Andrew Ng](https://www.coursera.org/learn/machine-learning)
-* 
 * [Univariate Linear Regression](https://github.com/ritchieng/ritchieng.github.io/blob/master/machinelearning/ml_one_variable_linear_regression.md)
