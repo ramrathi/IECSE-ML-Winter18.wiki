@@ -11,7 +11,8 @@
 6. [Data Visualization](https://github.com/ramrathi/IECSE-ML-Winter18/wiki/Data-Visualisation)
 
 ### Week 2
-> Starts on 13/12/18
+1. [Simple Linear Regression](https://github.com/ramrathi/IECSE-ML-Winter18/wiki/Univariate-Linear-Regression)
+2. [Multivariate Linear Regression](https://github.com/ramrathi/IECSE-ML-Winter18/wiki/Multivariate-Linear-Regression)
 ### Week 3
 > Starts on 19/12/18
 ### Week 4
