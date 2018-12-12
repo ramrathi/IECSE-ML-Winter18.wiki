@@ -11,7 +11,7 @@
 6. [Data Visualization](https://github.com/ramrathi/IECSE-ML-Winter18/wiki/Data-Visualisation)
 
 ### Week 2
-> Starts on 12/12/18
+> Starts on 13/12/18
 ### Week 3
 > Starts on 19/12/18
 ### Week 4
