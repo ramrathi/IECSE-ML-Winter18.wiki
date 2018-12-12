@@ -51,21 +51,21 @@ Note the 12m and the summation part: we are properly computing a mean. That 2 at
 
 Let me now expand the above equation. Since
 
-hθ(x(i))=θ0+θ1x(i) 
+hθ(x(i))=θ0+θ1x(i) \
 then
 
-MSE=1/2m∑i=1m(θ0+θ1x(i)−y(i))2 
+MSE=1/2m∑i=1m(θ0+θ1x(i)−y(i))2 \
 By convention we would define a cost function (aka loss function) J that is just the above equation written more compact:
 
 J(θ0,θ1)=1/2m∑i=1m(θ0+θ1x(i)−y(i))2 
 
 Now, we want to find good values of θ0 and θ1, so good that the above cost function can produce the best possible values, namely the smallest ones (because small values mean less errors). This is an optimization problem: the problem of finding the best solution from all feasible solutions. It can be written as
 
-θ0,θ1 minimize J(θ0,θ1) 
+θ0,θ1 minimize J(θ0,θ1) \
 
 Let's now feed our theoretical function with some real data. To better understand how the cost function works I will temporaly set θ0=0 so that our hypothesis function looks like
 
-hθ(x)=θ1x 
+hθ(x)=θ1x \
 and the minimization task like 
 
 θ1minimize J(θ1) 
