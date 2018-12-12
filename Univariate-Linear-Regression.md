@@ -51,24 +51,24 @@ Note the 12m and the summation part: we are properly computing a mean. That 2 at
 
 Let me now expand the above equation. Since
 
-hθ(x(i))=θ0+θ1x(i) \ 
+hθ(x(i))=θ0+θ1x(i) 
 then
 
-MSE=1/2m∑i=1m(θ0+θ1x(i)−y(i))2 \ 
+MSE=1/2m∑i=1m(θ0+θ1x(i)−y(i))2 
 By convention we would define a cost function (aka loss function) J that is just the above equation written more compact:
 
-J(θ0,θ1)=1/2m∑i=1m(θ0+θ1x(i)−y(i))2 \ 
+J(θ0,θ1)=1/2m∑i=1m(θ0+θ1x(i)−y(i))2 
 
 Now, we want to find good values of θ0 and θ1, so good that the above cost function can produce the best possible values, namely the smallest ones (because small values mean less errors). This is an optimization problem: the problem of finding the best solution from all feasible solutions. It can be written as
 
-θ0,θ1 minimize J(θ0,θ1) \
+θ0,θ1 minimize J(θ0,θ1) 
 
 Let's now feed our theoretical function with some real data. To better understand how the cost function works I will temporaly set θ0=0 so that our hypothesis function looks like
 
-hθ(x)=θ1x \ 
-and the minimization task like \ 
+hθ(x)=θ1x 
+and the minimization task like 
 
-θ1minimize J(θ1) \ 
+θ1minimize J(θ1) 
 
 This will help a lot with cost function visualization: keeping θ0≠0 would require a three-dimentional plot that initially would be a source of annoyance. Just remember: with θ0=0 the hypothesis function becomes a line passing through the origin (0,0), while θ1 controls the slope.
 
@@ -77,9 +77,9 @@ This will help a lot with cost function visualization: keeping θ0≠0 would req
 
 Changing the values of θ1, namely changing the slope of the hypothesis function produces points in the cost function.
 
-For example, with θ1=1: \ 
+For example, with θ1=1:  
 
-J(θ1=1)=1/2m∑i=1m(hθ(xi)−y(i))2 \ 
+J(θ1=1)=1/2m∑i=1m(hθ(xi)−y(i))2 
 
 since θ0=0 I can write the hypothesis function like that:
 
