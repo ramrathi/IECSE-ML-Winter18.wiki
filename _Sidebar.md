@@ -14,8 +14,8 @@
 1. [Simple Linear Regression](https://github.com/ramrathi/IECSE-ML-Winter18/wiki/Univariate-Linear-Regression)
 2. [Multivariate Linear Regression](https://github.com/ramrathi/IECSE-ML-Winter18/wiki/Multivariate-Linear-Regression)
 ### Week 3
-> Starts on 19/12/18
+> Starts on 22/12/18
 ### Week 4
-> Starts on 26/12/18
+> Starts on 28/12/18
 
 
