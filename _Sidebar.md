@@ -14,7 +14,7 @@
 1. [Simple Linear Regression](https://github.com/ramrathi/IECSE-ML-Winter18/wiki/Univariate-Linear-Regression)
 2. [Multivariate Linear Regression](https://github.com/ramrathi/IECSE-ML-Winter18/wiki/Multivariate-Linear-Regression)
 ### Week 3
-> Starts on 22/12/18
+1. [Logistic Regression Theory] (https://github.com/ramrathi/IECSE-ML-Winter18/wiki/Basic-Logistic-Regression)
 ### Week 4
 > Starts on 28/12/18
 
