@@ -66,9 +66,9 @@ Single Variate Logistic regression would have a **Linear Decision Boundary** whi
 Further we shall discuss on the Logistic Regression Model.
 
 ### Make sure to watch -  
-https://www.youtube.com/watch?v=-la3q9d7AKQ
-https://www.youtube.com/watch?v=t1IT5hZfS48
-https://www.youtube.com/watch?v=F_VG4LNjZZw
-https://www.youtube.com/watch?v=HIQlmHxI6-0
+https://www.youtube.com/watch?v=-la3q9d7AKQ  
+https://www.youtube.com/watch?v=t1IT5hZfS48  
+https://www.youtube.com/watch?v=F_VG4LNjZZw  
+https://www.youtube.com/watch?v=HIQlmHxI6-0  
 
 
