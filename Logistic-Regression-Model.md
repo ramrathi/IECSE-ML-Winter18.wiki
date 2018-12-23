@@ -67,3 +67,6 @@ If you finish this winter project well on time, you may have a look at neural ne
 Go ahead and actually try implementing this on your own. I know, it looks kinda hard, especially if you didn't implement the linear regression one till now (In which case don't even bother reading this doc, go back)  
 We'll provide a demo to help you guys understand.   
 
+## Make sure to watch- 
+https://www.youtube.com/watch?v=D8alok2P468  
+https://www.youtube.com/watch?v=NmjT1_nClzg [The whole series. If you manage to finish this series you'll be pro at regression]
