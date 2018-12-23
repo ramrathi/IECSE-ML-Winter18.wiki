@@ -48,5 +48,18 @@ The activation functions end up as our hypothesis and the values are inserted in
 
 ### Hypothesis Interpretation
 
-Since we are still predicting the values, our output is still a prediction, in other words any point that lies in the curve would have our hypothesis function provide a probabilistic answer instead of an ideal "Yes or No". In such cases, we would have to provide a threshold value that 
+Since we are still predicting the values, our output is still a prediction, in other words any point that lies in the curve would have our hypothesis function provide a probabilistic answer instead of an ideal "Yes or No". In such cases, we would have to provide a threshold value that segregates the yes from the no. Ideally the ones above is a yes(Higher place value) and the ones below a no(Lower place value).  
+
+Such a prediction based on the threshold value gives a line that provides a boundary between the 2 classes otherwise known as the decision boundary. 
+**Note that the decision boundary is not dependent on the training set but instead on the hypothesis function**  
+
+![](https://raw.githubusercontent.com/ritchieng/machine-learning-stanford/master/w3_logistic_regression_regularization/logistic_regression_boundaries.png)
+
+In the above image note the variable z is used to denote the vector multiplication of the features with its respective parameters. Again the number of features will determine whether its a Logistic Single Variate Regression or a Multi-Variate Regression.
+
+Single Variate Logistic regression would have a Linear Decision Boundary while Multi-Variate Logistic Regression would have a Non-Linear Decision Boundary  
+
+![](https://raw.githubusercontent.com/ritchieng/machine-learning-stanford/master/w3_logistic_regression_regularization/logistic_regression_boundaries2.png)
+
+![](https://raw.githubusercontent.com/ritchieng/machine-learning-stanford/master/w3_logistic_regression_regularization/logistic_regression_boundaries3.png)
 
