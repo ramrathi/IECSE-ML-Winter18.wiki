@@ -57,9 +57,12 @@ Such a prediction based on the threshold value gives a line that provides a boun
 
 In the above image note the variable z is used to denote the vector multiplication of the features with its respective parameters. Again the number of features will determine whether its a Logistic Single Variate Regression or a Multi-Variate Regression.
 
-Single Variate Logistic regression would have a Linear Decision Boundary while Multi-Variate Logistic Regression would have a Non-Linear Decision Boundary  
+Single Variate Logistic regression would have a **Linear Decision Boundary** while Multi-Variate Logistic Regression would have a **Non Linear Decision Boundary**  
 
 ![](https://raw.githubusercontent.com/ritchieng/machine-learning-stanford/master/w3_logistic_regression_regularization/logistic_regression_boundaries2.png)
 
 ![](https://raw.githubusercontent.com/ritchieng/machine-learning-stanford/master/w3_logistic_regression_regularization/logistic_regression_boundaries3.png)
+
+Further we shall discuss on the Logistic Regression Model.
+
 
