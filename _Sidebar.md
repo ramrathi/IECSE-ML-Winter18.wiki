@@ -16,7 +16,6 @@
 ### Week 3
 1. [Logistic Regression Theory](https://github.com/ramrathi/IECSE-ML-Winter18/wiki/Basic-Logistic-Regression)
 2. [Logistic Regression Model](https://github.com/ramrathi/IECSE-ML-Winter18/wiki/Logistic-Regression-Model)
-### Week 4
-> Starts on 28/12/18
+
 
 
